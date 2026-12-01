@@ -23,11 +23,10 @@ jobs:
     # Checks-out repository under $GITHUB_WORKSPACE, so the job can access it
     - uses: actions/checkout@v4
 
-    # Run using Python 3.8 for consistency and aiohttp
-    - name: Set up Python 3.8
+    - name: Set up Python 3.13
       uses: actions/setup-python@v5
       with:
-        python-version: '3.8'
+        python-version: '3.13'
         architecture: 'x64'
 
     # Cache dependencies. From:
